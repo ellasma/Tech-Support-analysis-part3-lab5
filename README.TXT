@@ -27,9 +27,19 @@ Then start describing your problem by typing in the terminal window.
 
 The purpose of this project is to demonstrate and study library classes, such 
 as ArrayList, HashMap, HashSet, and Random.
--------------------
-jjdjjjd
-44
-45
-46
-47
+------------------
+43. adds the key-value pair only if the key is not already present in the map.
+44. added the code
+46. it shows Class names, methods and fields, javadoc comments
+47.
+@param name description
+@return description
+@auhtor
+@version
+48.
+@throws
+@see
+{@code text}
+@since
+49.
+

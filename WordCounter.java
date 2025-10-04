@@ -31,4 +31,14 @@ public class WordCounter
             counts.put(word, counter + 1);
         }
     }
+    
+    public void printWordCounts(HashMap<String, String> responseMap)
+    {
+        System.out.println("\nWord usage statistics:");
+        for (String word : counts.keySet()) {
+            if (!responseMap.containsKey(word))
+            System.out.println(word + ":" + counts.get(word));
+        }
+        
+    }
 }
