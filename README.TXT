@@ -27,3 +27,9 @@ Then start describing your problem by typing in the terminal window.
 
 The purpose of this project is to demonstrate and study library classes, such 
 as ArrayList, HashMap, HashSet, and Random.
+-------------------
+jjdjjjd
+44
+45
+46
+47
